@@ -77,7 +77,13 @@ jobs:
       - name: Compilar FFmpeg
         if: steps.ffmpeg.outputs.cache-hit != 'true'
         run: scripts/build_ffmpeg_android.sh
-      - run: pip install buildozer "cython<3.1" setuptools
+      - name: Instalar Buildozer
+        run: |
+          pip install "buildozer==1.6.0" "cython<3.1" setuptools
+          # Buildozer elige la build-tools mas alta, incluso una "rc" que no se puede instalar.
+          F="$(python -c 'import buildozer.targets.android as a; print(a.__file__)')"
+          sed -i 's/sorted(available_v_build_tools)\[-1\]/max(v for v in available_v_build_tools if not v.is_prerelease)/' "$F"
+          grep -q "if not v.is_prerelease" "$F"
       - run: buildozer -v android debug
       - name: Comprobar el contenido del APK
         run: |
