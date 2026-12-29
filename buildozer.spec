@@ -24,7 +24,7 @@ android.accept_sdk_license = True
 android.add_libs_arm64_v8a = libs/arm64-v8a/*.so
 android.add_libs_armeabi_v7a = libs/armeabi-v7a/*.so
 
-p4a.branch = master
+p4a.branch = v2026.05.09
 
 [buildozer]
 log_level = 2
