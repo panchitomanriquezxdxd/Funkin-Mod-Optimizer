@@ -9,7 +9,7 @@ source.include_exts = py,png,ttf,txt
 source.exclude_dirs = tests,scripts,libs,bin,dist,build,.github,.buildozer,.ffmpeg-build
 source.exclude_patterns = pc.py,requirements.txt
 
-requirements = python3,kivy,pillow,pyjnius,android
+requirements = python3,kivy,pillow,pyjnius,android,charset-normalizer==3.4.4
 orientation = portrait
 fullscreen = 0
 icon.filename = %(source.dir)s/assets/icon.png
