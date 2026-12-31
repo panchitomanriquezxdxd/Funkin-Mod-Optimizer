@@ -7,9 +7,9 @@ version = 1.0.0
 source.dir = .
 source.include_exts = py,png,ttf,txt
 source.exclude_dirs = tests,scripts,libs,bin,dist,build,.github,.buildozer,.ffmpeg-build
-source.exclude_patterns = pc.py,requirements.txt
+source.exclude_patterns = pc.py,requirements.txt,constraints.txt
 
-requirements = python3,kivy,pillow,pyjnius,android,charset-normalizer==3.4.4
+requirements = python3,kivy,pillow,pyjnius,android
 orientation = portrait
 fullscreen = 0
 icon.filename = %(source.dir)s/assets/icon.png

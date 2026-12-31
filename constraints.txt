@@ -1,0 +1,2 @@
+# python-for-android resuelve charset-normalizer 3.5.x a un wheel de Android que no se puede instalar.
+charset-normalizer==3.4.4
